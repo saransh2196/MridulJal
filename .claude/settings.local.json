@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node -v)",
+      "PowerShell(npm -v)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); node -v; npm -v)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"d:\\\\WORK\\\\DeliverIQ\" | Out-Null; Set-Location \"d:\\\\WORK\\\\DeliverIQ\"; $env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npm init adonisjs@latest backend -- --kit=api --db=postgres -y)",
+      "PowerShell(Set-Location \"d:\\\\WORK\\\\DeliverIQ\"; $env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npx create-adonisjs@latest backend --kit=api --db=postgres --auth-guard=access_tokens)",
+      "PowerShell(Set-Location \"d:\\\\WORK\\\\DeliverIQ\\\\backend\"; $env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npm run typecheck)"
+    ]
+  }
+}

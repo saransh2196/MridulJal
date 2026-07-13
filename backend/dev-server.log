@@ -1,0 +1,16 @@
+c[ info ] starting server in hmr mode...
+[ info ] loading hooks...
+[ info ] generating indexes...
+[ info ] codegen: created 5 file(s)
+[ info ] starting HTTP server...
+╭─────────────────────────────────────────────────╮
+│                                                 │
+│    Server address: http://127.0.0.1:3333        │
+│    Mode: hmr                                    │
+│    Ready in: 756 ms                             │
+│    Press h to show help                         │
+│                                                 │
+╰─────────────────────────────────────────────────╯
+[18:17:07.330] [32mINFO[39m (10224): [36mstarted HTTP server on 0.0.0.0:3333[39m
+[ info ] watching file system for changes...
+[ info ] tuyau: created api client registry (./.adonisjs/client/registry) (1.74 ms)

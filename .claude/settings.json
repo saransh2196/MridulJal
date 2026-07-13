@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:Path += \";C:\\\\Program Files\\\\PostgreSQL\\\\17\\\\bin;C:\\\\Program Files\\\\PostgreSQL\\\\16\\\\bin;C:\\\\Program Files\\\\PostgreSQL\\\\15\\\\bin\"; Get-Command psql -ErrorAction SilentlyContinue | Select-Object Source)",
+      "Read(//c/Program Files/PostgreSQL/**)",
+      "PowerShell($env:Path += \";C:\\\\Program Files\\\\PostgreSQL\\\\18\\\\bin\"; $env:PGPASSWORD=\"root\"; psql -U postgres -h 127.0.0.1 -p 5432 -c \"SELECT 1;\")",
+      "PowerShell($env:Path += \";C:\\\\Program Files\\\\PostgreSQL\\\\18\\\\bin\"; $env:PGPASSWORD=\"root\"; psql -U postgres -h 127.0.0.1 -p 5432 -c \"CREATE DATABASE mridul_jal;\"; psql -U postgres -h 127.0.0.1 -p 5432 -c \"CREATE DATABASE mridul_jal_test;\")",
+      "PowerShell(Set-Location \"d:\\\\WORK\\\\DeliverIQ\\\\backend\"; $env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); node ace migration:run --force)",
+      "PowerShell(Set-Location \"d:\\\\WORK\\\\DeliverIQ\\\\backend\"; $env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npm run typecheck)",
+      "PowerShell(Set-Location \"d:\\\\WORK\\\\DeliverIQ\\\\backend\"; $env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); Start-Process -NoNewWindow -FilePath \"node\" -ArgumentList \"ace serve --hmr\" -RedirectStandardOutput \"d:\\\\WORK\\\\DeliverIQ\\\\backend\\\\dev-server.log\" -RedirectStandardError \"d:\\\\WORK\\\\DeliverIQ\\\\backend\\\\dev-server.err.log\"; Start-Sleep -Seconds 6; Get-Content \"d:\\\\WORK\\\\DeliverIQ\\\\backend\\\\dev-server.log\" -Tail 20)",
+      "PowerShell(Get-Process node -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowTitle -eq \"\" } | Select-Object Id, ProcessName; Remove-Item \"d:\\\\WORK\\\\DeliverIQ\\\\backend\\\\test-context.json\" -ErrorAction SilentlyContinue)",
+      "PowerShell(flutter --version)",
+      "PowerShell(winget install -e --id Google.Flutter --silent --accept-package-agreements --accept-source-agreements)",
+      "PowerShell(winget search flutter)",
+      "PowerShell(winget install --id Git.Git -e --silent --accept-package-agreements --accept-source-agreements)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); flutter --version)"
+    ]
+  }
+}
